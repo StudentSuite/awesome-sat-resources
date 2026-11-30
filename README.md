@@ -11,7 +11,7 @@ A curated list of free practice tests, video lessons, vocab, and communities for
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-25-blue)
+![Resources](https://img.shields.io/badge/resources-27-blue)
 ![Sections](https://img.shields.io/badge/sections-5-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-lightgrey.svg)](CHANGELOG.md)
 
@@ -33,8 +33,8 @@ This list goes deep on one exam. [Awesome Study Resources](https://github.com/St
 
 | Icon | Section | Resources |
 | :-: | --- | :-: |
-| <span role="img" aria-label="Practice Tests icon">⏱️</span> | [Practice Tests](#practice-tests) | 7 |
-| <span role="img" aria-label="Formula Sheets icon">📐</span> | [Formula Sheets](#formula-sheets) | 1 |
+| <span role="img" aria-label="Practice Tests icon">⏱️</span> | [Practice Tests](#practice-tests) | 8 |
+| <span role="img" aria-label="Formula Sheets icon">📐</span> | [Formula Sheets](#formula-sheets) | 2 |
 | <span role="img" aria-label="Video Lessons &amp; YouTube icon">🎬</span> | [Video Lessons & YouTube](#video-lessons--youtube) | 10 |
 | <span role="img" aria-label="Communities icon">👥</span> | [Communities](#communities) | 5 |
 | <span role="img" aria-label="Vocab Bank icon">🔤</span> | [Vocab Bank](#vocab-bank) | 2 |
@@ -53,6 +53,7 @@ Full-length practice tests and question banks for building stamina and drilling 
 <summary>Practice Tests</summary>
 
 - **[1600.now](https://1600.now/)** - Practice SAT questions and timed tests with answer explanations.
+- **[BoldSAT](https://boldsat.com/)** - Take Bluebook-style adaptive tests and skill drills with explanations.
 - **[College Board Bluebook](https://bluebook.collegeboard.org)** - The official app that delivers full-length adaptive practice tests.
 - **[College Board SAT Practice](https://satsuite.collegeboard.org/practice)** - Take official SAT practice tests and review sample questions.
 - **[College Board Student Question Bank](https://satsuite.collegeboard.org/practice/student-question-bank)** - Filter thousands of official questions by section, skill, and difficulty.
@@ -72,6 +73,7 @@ Reference sheets covering the formulas and facts the Digital SAT expects you to 
 <summary>Formula Sheets</summary>
 
 - **[Albert.io Digital SAT Math Cheat Sheet](https://www.albert.io/blog/wp-content/uploads/2026/03/The-Ultimate-Digital-SAT-Math-Cheat-Sheet.pdf)** - Two-page PDF covering every Digital SAT math topic and formula.
+- **[BoldSAT SAT Math Reference](https://boldsat.com/resources/math)** - Review the formulas and facts tested on Digital SAT math.
 
 </details>
 
