@@ -11,7 +11,7 @@ A curated list of free practice tests, video lessons, vocab, and communities for
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![Resources](https://img.shields.io/badge/resources-25-blue)
+![Resources](https://img.shields.io/badge/resources-26-blue)
 ![Sections](https://img.shields.io/badge/sections-5-purple)
 [![Changelog](https://img.shields.io/badge/changelog-v1.0.0-lightgrey.svg)](CHANGELOG.md)
 
@@ -33,7 +33,7 @@ This list goes deep on one exam. [Awesome Study Resources](https://github.com/St
 
 | Icon | Section | Resources |
 | :-: | --- | :-: |
-| <span role="img" aria-label="Practice Tests icon">⏱️</span> | [Practice Tests](#practice-tests) | 7 |
+| <span role="img" aria-label="Practice Tests icon">⏱️</span> | [Practice Tests](#practice-tests) | 8 |
 | <span role="img" aria-label="Formula Sheets icon">📐</span> | [Formula Sheets](#formula-sheets) | 1 |
 | <span role="img" aria-label="Video Lessons &amp; YouTube icon">🎬</span> | [Video Lessons & YouTube](#video-lessons--youtube) | 10 |
 | <span role="img" aria-label="Communities icon">👥</span> | [Communities](#communities) | 5 |
@@ -53,6 +53,7 @@ Full-length practice tests and question banks for building stamina and drilling 
 <summary>Practice Tests</summary>
 
 - **[1600.now](https://1600.now/)** - Practice SAT questions and timed tests with answer explanations.
+- **[Ashore SAT Topic Practice](https://tryashore.com/sat/math/linear-equations-and-inequalities)** - Review each SAT skill with free practice questions and explanations.
 - **[College Board Bluebook](https://bluebook.collegeboard.org)** - The official app that delivers full-length adaptive practice tests.
 - **[College Board SAT Practice](https://satsuite.collegeboard.org/practice)** - Take official SAT practice tests and review sample questions.
 - **[College Board Student Question Bank](https://satsuite.collegeboard.org/practice/student-question-bank)** - Filter thousands of official questions by section, skill, and difficulty.
