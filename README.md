@@ -37,7 +37,7 @@ This list goes deep on one exam. [Awesome Study Resources](https://github.com/St
 | <span role="img" aria-label="Formula Sheets icon">📐</span> | [Formula Sheets](#formula-sheets) | 1 |
 | <span role="img" aria-label="Video Lessons &amp; YouTube icon">🎬</span> | [Video Lessons & YouTube](#video-lessons--youtube) | 10 |
 | <span role="img" aria-label="Communities icon">👥</span> | [Communities](#communities) | 5 |
-| <span role="img" aria-label="Vocab Bank icon">🔤</span> | [Vocab Bank](#vocab-bank) | 2 |
+| <span role="img" aria-label="Vocab Bank icon">🔤</span> | [Vocab Bank](#vocab-bank) | 3 |
 
 [More from StudentSuite](#more-from-studentsuite) &middot; [Sister lists](#sister-lists) &middot; [A Note on Links](#a-note-on-links) &middot; [Quality Standards](#quality-standards) &middot; [Contributing](#contributing) &middot; [Contributors](#contributors) &middot; [License](#license)
 
@@ -144,6 +144,7 @@ Word lists and flashcards for the reading and writing sections, free only.
 
 - **[PrepScholar SAT Vocabulary Words](https://blog.prepscholar.com/sat-vocabulary-words)** - Study 384 common digital SAT words with example sentences.
 - **[Vocabulary.com SAT Word Lists](https://www.vocabulary.com/lists/)** - Learn SAT-level words with adaptive games and lists.
+- **[Word Atlas](https://0xlei.tech/words/)** - Free open-source visual vocabulary bank with 7,298 illustrated academic English words, word-family links, audio examples, and FSRS-6 review.
 
 </details>
 
